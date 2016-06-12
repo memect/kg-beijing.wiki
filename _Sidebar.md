@@ -1,0 +1,16 @@
+#KG小组北京一期成员github账号：
+
+     姓名       账号 
+1.   胡杨      superhy
+2.   徐卓夫    ipush
+3.   侯月源    moonscar
+4.   田昌海    Jamestch
+5.   高晓燕    elisagao
+6.   侯立莎    yimiwawa
+7.   耿新鹏    xpgeng
+8.   梁方舟    pklfz
+9.   郑胤      lan09
+10.  王鸿碧    wang101
+11.  李靖      10113408
+12.  方东昊    Spirit-Dongdong
+
