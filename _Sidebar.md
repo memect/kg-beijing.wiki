@@ -9,7 +9,7 @@
 6.   侯立莎    yimiwawa
 7.   耿新鹏    xpgeng
 8.   梁方舟    pklfz
-9.   郑胤      lan09  （TBD）
+9.   郑胤      Lan09  （TBD）
 10.  王鸿碧    wang101
 11.  李靖      L0113408 
 12.  方东昊    Spirit-Dongdong
